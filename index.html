@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZVsecurity — Sovereign-Grade AI Threat Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scan-line overlay -->
+    <div class="scanline-overlay" aria-hidden="true"></div>
+    <!-- Grid background -->
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="logo" aria-label="ZVsecurity Home">
+                <span class="logo-bracket">[</span>ZV<span class="logo-accent">SEC</span><span class="logo-bracket">]</span>
+            </a>
+            <ul class="nav-links" id="nav-links" role="navigation">
+                <li><a href="#threat-surface">Capabilities</a></li>
+                <li><a href="#protocol">Protocol</a></li>
+                <li><a href="#access-tiers">Access</a></li>
+                <li><a href="#intelligence">Intelligence</a></li>
+                <li><a href="#deploy" class="nav-cta">Deploy Now</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+        <div class="hero-status-bar">
+            <span class="status-dot active"></span>
+            <span class="mono">THREAT LEVEL: ELEVATED</span>
+            <span class="divider">|</span>
+            <span class="mono">SYSTEMS MONITORING: ACTIVE</span>
+            <span class="divider">|</span>
+            <span class="mono">UPTIME: 99.97%</span>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="mono tag-open">&lt;</span>
+                <span class="mono">SOVEREIGN THREAT INTELLIGENCE</span>
+                <span class="mono tag-close">/&gt;</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line-1">AI That Hunts</span>
+                <span class="line-2">Before They <em>Strike</em></span>
+            </h1>
+            <p class="hero-desc">
+                ZVsecurity deploys adaptive machine-learning models trained on sovereign-grade threat intelligence.
+                Millisecond detection. Zero tolerance. Total situational awareness.
+            </p>
+            <div class="hero-actions">
+                <a href="#deploy" class="btn btn-primary">
+                    <span>Initialize Deployment</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#protocol" class="btn btn-ghost">View Architecture</a>
+            </div>
+            <div class="hero-metrics">
+                <div class="metric">
+                    <span class="metric-value" data-target="99.9" data-suffix="%">—</span>
+                    <span class="metric-label">Detection Rate</span>
+                </div>
+                <div class="metric-sep" aria-hidden="true"></div>
+                <div class="metric">
+                    <span class="metric-value" data-target="45" data-suffix="ms">—</span>
+                    <span class="metric-label">Mean Response</span>
+                </div>
+                <div class="metric-sep" aria-hidden="true"></div>
+                <div class="metric">
+                    <span class="metric-value" data-target="10" data-suffix="K+">—</span>
+                    <span class="metric-label">Secured Orgs</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+            <div class="radar-wrap">
+                <div class="radar">
+                    <div class="radar-ring r1"></div>
+                    <div class="radar-ring r2"></div>
+                    <div class="radar-ring r3"></div>
+                    <div class="radar-sweep"></div>
+                    <div class="radar-blip b1"></div>
+                    <div class="radar-blip b2"></div>
+                    <div class="radar-blip b3"></div>
+                    <div class="radar-center"></div>
+                </div>
+                <div class="radar-label top">N</div>
+                <div class="radar-label right">E</div>
+                <div class="radar-label bottom">S</div>
+                <div class="radar-label left">W</div>
+            </div>
+            <div class="threat-feed">
+                <div class="feed-header"><span class="status-dot active"></span><span class="mono">LIVE THREAT FEED</span></div>
+                <div class="feed-items" id="threat-feed">
+                    <div class="feed-item blocked"><span class="mono feed-tag">BLOCK</span><span>SQL Injection — 185.176.x.x</span></div>
+                    <div class="feed-item warn"><span class="mono feed-tag">WARN</span><span>Port Scan — 94.102.x.x</span></div>
+                    <div class="feed-item blocked"><span class="mono feed-tag">BLOCK</span><span>Brute Force — 45.33.x.x</span></div>
+                    <div class="feed-item info"><span class="mono feed-tag">INFO</span><span>New ML Model Deployed v3.14</span></div>
+                    <div class="feed-item blocked"><span class="mono feed-tag">BLOCK</span><span>XSS Attempt — 203.0.x.x</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By -->
+    <section class="trusted">
+        <p class="mono trusted-label">TRUSTED BY CRITICAL INFRASTRUCTURE</p>
+        <div class="trusted-logos">
+            <span>APEX FINANCIAL</span>
+            <span>MERIDIAN HEALTH</span>
+            <span>NEXUS CLOUD</span>
+            <span>DELTA LOGISTICS</span>
+            <span>FORTIS BANK</span>
+            <span>STRATOS ENERGY</span>
+        </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="capabilities" id="threat-surface">
+        <div class="section-header">
+            <p class="mono section-tag">// CAPABILITIES</p>
+            <h2>Weapon-Grade Security Features</h2>
+            <p class="section-desc">Every module battle-tested against nation-state actors, ransomware syndicates, and zero-day exploits.</p>
+        </div>
+        <div class="caps-grid">
+            <div class="cap-card" data-index="01">
+                <div class="cap-index mono">01</div>
+                <div class="cap-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="var(--accent)" stroke-width="1.5"/><path d="M14 8v6l4 2" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <h3>Adaptive ML Engine</h3>
+                <p>Self-refining models trained on 2.4B labeled threat events. Detects zero-days before signatures exist.</p>
+                <div class="cap-stat"><span class="mono">2.4B</span> training events</div>
+            </div>
+            <div class="cap-card" data-index="02">
+                <div class="cap-index mono">02</div>
+                <div class="cap-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="2" stroke="var(--accent)" stroke-width="1.5"/><path d="M4 12h20M12 4v20" stroke="var(--accent)" stroke-width="1.5"/></svg>
+                </div>
+                <h3>Global Threat Matrix</h3>
+                <p>Real-time intelligence feeds from 180 countries. Updated every 340ms with new attack vectors and IOCs.</p>
+                <div class="cap-stat"><span class="mono">180</span> country feeds</div>
+            </div>
+            <div class="cap-card" data-index="03">
+                <div class="cap-index mono">03</div>
+                <div class="cap-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><polyline points="4,20 10,12 16,16 22,6" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round" fill="none"/></svg>
+                </div>
+                <h3>Behavioral Analytics</h3>
+                <p>UEBA at machine speed. Baseline normal. Flag anomalies. Stop insider threats before data leaves.</p>
+                <div class="cap-stat"><span class="mono">340ms</span> feed refresh</div>
+            </div>
+            <div class="cap-card" data-index="04">
+                <div class="cap-index mono">04</div>
+                <div class="cap-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4L4 10v8l10 6 10-6V10L14 4z" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <h3>Zero-Trust Enforcement</h3>
+                <p>Never trust, always verify. Continuous authorization across every packet, session, and API call.</p>
+                <div class="cap-stat"><span class="mono">100%</span> packet inspection</div>
+            </div>
+            <div class="cap-card" data-index="05">
+                <div class="cap-index mono">05</div>
+                <div class="cap-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="4" stroke="var(--accent)" stroke-width="1.5"/><circle cx="14" cy="14" r="10" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3"/></svg>
+                </div>
+                <h3>API-First Architecture</h3>
+                <p>Embed into any stack via REST or GraphQL. SDKs for Python, Go, Rust, Node. Full SIEM compatibility.</p>
+                <div class="cap-stat"><span class="mono">6</span> native SDK languages</div>
+            </div>
+            <div class="cap-card" data-index="06">
+                <div class="cap-index mono">06</div>
+                <div class="cap-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 14h16M14 6v16" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/><circle cx="14" cy="14" r="10" stroke="var(--accent)" stroke-width="1.5"/></svg>
+                </div>
+                <h3>Incident War Room</h3>
+                <p>Dedicated SOC analysts. 4-minute guaranteed escalation. Post-incident forensics within 24 hours.</p>
+                <div class="cap-stat"><span class="mono">4min</span> SLA escalation</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protocol / How It Works -->
+    <section class="protocol" id="protocol">
+        <div class="section-header">
+            <p class="mono section-tag">// OPERATIONAL PROTOCOL</p>
+            <h2>Four Stages to Total Coverage</h2>
+        </div>
+        <div class="protocol-steps">
+            <div class="proto-step" data-step="01">
+                <div class="proto-num mono">01</div>
+                <div class="proto-connector" aria-hidden="true"></div>
+                <div class="proto-body">
+                    <h3>Deploy Agent</h3>
+                    <p>Lightweight 12MB binary. Docker, bare-metal, or cloud-native. Zero-downtime rollout with automated rollback.</p>
+                    <div class="proto-code mono">&gt; zvsec deploy --env production --auto-scale</div>
+                </div>
+            </div>
+            <div class="proto-step" data-step="02">
+                <div class="proto-num mono">02</div>
+                <div class="proto-connector" aria-hidden="true"></div>
+                <div class="proto-body">
+                    <h3>Continuous Surveillance</h3>
+                    <p>Deep packet inspection at line speed. All traffic, all protocols, all endpoints. No blind spots.</p>
+                    <div class="proto-code mono">&gt; zvsec monitor --mode deep-packet --coverage full</div>
+                </div>
+            </div>
+            <div class="proto-step" data-step="03">
+                <div class="proto-num mono">03</div>
+                <div class="proto-connector" aria-hidden="true"></div>
+                <div class="proto-body">
+                    <h3>AI Threat Classification</h3>
+                    <p>Multi-model ensemble scoring every event. CVSS enrichment. Kill-chain mapping. False positive rate: 0.003%.</p>
+                    <div class="proto-code mono">&gt; event classified: CRITICAL [CVE-2024-xxxx] — action: BLOCK</div>
+                </div>
+            </div>
+            <div class="proto-step last" data-step="04">
+                <div class="proto-num mono">04</div>
+                <div class="proto-body">
+                    <h3>Autonomous Response</h3>
+                    <p>Block, isolate, patch, and notify. Human-approved playbooks executed in 45ms. Full audit trail.</p>
+                    <div class="proto-code mono">&gt; incident resolved — report available in dashboard</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="access-tiers" id="access-tiers">
+        <div class="section-header">
+            <p class="mono section-tag">// ACCESS TIERS</p>
+            <h2>Clear Operational Pricing</h2>
+            <p class="section-desc">All plans include SOC access, threat intelligence, and 30-day free trial. No credit card required.</p>
+        </div>
+        <div class="tiers-grid">
+            <div class="tier-card">
+                <div class="tier-designation mono">TIER-1 / SENTINEL</div>
+                <div class="tier-price"><sup>$</sup>99<sub>/mo</sub></div>
+                <p class="tier-scope">Small teams up to 5 systems</p>
+                <ul class="tier-features">
+                    <li class="included">Basic ML threat detection</li>
+                    <li class="included">Email alerting + dashboard</li>
+                    <li class="included">7-day log retention</li>
+                    <li class="included">Community threat feed</li>
+                    <li class="excluded">Behavioral analytics</li>
+                    <li class="excluded">Custom integrations</li>
+                </ul>
+                <a href="#deploy" class="btn btn-tier-ghost">Initialize SENTINEL</a>
+            </div>
+            <div class="tier-card featured">
+                <div class="tier-badge mono">MOST DEPLOYED</div>
+                <div class="tier-designation mono">TIER-2 / GUARDIAN</div>
+                <div class="tier-price"><sup>$</sup>499<sub>/mo</sub></div>
+                <p class="tier-scope">Growing teams up to 50 systems</p>
+                <ul class="tier-features">
+                    <li class="included">Advanced ML + UEBA engine</li>
+                    <li class="included">Priority 24/7 SOC access</li>
+                    <li class="included">90-day log retention</li>
+                    <li class="included">Global threat intelligence</li>
+                    <li class="included">Behavioral analytics</li>
+                    <li class="excluded">Custom integrations</li>
+                </ul>
+                <a href="#deploy" class="btn btn-primary">Initialize GUARDIAN</a>
+            </div>
+            <div class="tier-card">
+                <div class="tier-designation mono">TIER-3 / SOVEREIGN</div>
+                <div class="tier-price tier-custom">Custom</div>
+                <p class="tier-scope">Unlimited systems, enterprise SLA</p>
+                <ul class="tier-features">
+                    <li class="included">Full ML suite + threat hunting</li>
+                    <li class="included">Dedicated SOC team</li>
+                    <li class="included">Unlimited log retention</li>
+                    <li class="included">Private threat intelligence</li>
+                    <li class="included">Custom integrations + SLAs</li>
+                    <li class="included">On-prem deployment option</li>
+                </ul>
+                <a href="#deploy" class="btn btn-tier-ghost">Contact SOVEREIGN Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intelligence / Testimonials -->
+    <section class="intelligence" id="intelligence">
+        <div class="section-header">
+            <p class="mono section-tag">// FIELD INTELLIGENCE</p>
+            <h2>From the Frontlines</h2>
+        </div>
+        <div class="intel-grid">
+            <blockquote class="intel-card">
+                <div class="intel-rating mono">★★★★★</div>
+                <p>"ZVsecurity's AI flagged an APT lateral movement attempt that our SIEM missed for 3 days. Response time cut from hours to seconds."</p>
+                <footer>
+                    <strong>Sarah Chen</strong>
+                    <span>Chief Security Officer — TechCorp Global</span>
+                </footer>
+            </blockquote>
+            <blockquote class="intel-card">
+                <div class="intel-rating mono">★★★★★</div>
+                <p>"Deployed across 47 cloud instances in 2 hours. The behavioral anomaly detection caught a compromised service account on day one."</p>
+                <footer>
+                    <strong>Michael Rodriguez</strong>
+                    <span>CTO — FinanceFlow Inc.</span>
+                </footer>
+            </blockquote>
+            <blockquote class="intel-card">
+                <div class="intel-rating mono">★★★★★</div>
+                <p>"Best security ROI we've seen. Blocked $4.2M in potential ransomware damage in Q1 alone. The SOC team is exceptional."</p>
+                <footer>
+                    <strong>Elena Vasquez</strong>
+                    <span>Security Director — CloudScale Systems</span>
+                </footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Deploy CTA -->
+    <section class="deploy-cta" id="deploy">
+        <div class="cta-content">
+            <p class="mono section-tag">// INITIALIZE DEPLOYMENT</p>
+            <h2>Your perimeter is live. <br>Your defenses should be too.</h2>
+            <p>Join 10,000+ organizations under ZVsecurity protection. Fully operational in under 2 hours.</p>
+            <form class="deploy-form" id="deploy-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email" class="mono">WORK EMAIL</label>
+                        <input type="email" id="email" name="email" placeholder="ops@company.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="org" class="mono">ORGANIZATION</label>
+                        <input type="text" id="org" name="org" placeholder="Acme Corp" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">Deploy Now</span>
+                        <span class="btn-loading" hidden>Initializing...</span>
+                    </button>
+                </div>
+                <p class="form-note mono">// No credit card. 30-day free trial. Enterprise SLA included.</p>
+                <p class="form-success" id="form-success" hidden>✓ Access request received. Check your inbox for deployment credentials.</p>
+            </form>
+        </div>
+        <div class="cta-art" aria-hidden="true">
+            <div class="pulse-ring pr1"></div>
+            <div class="pulse-ring pr2"></div>
+            <div class="pulse-ring pr3"></div>
+            <div class="shield-icon">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                    <path d="M32 8L8 20v16c0 14 12 22 24 26 12-4 24-12 24-26V20L32 8z" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M22 32l6 6 14-14" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="logo"><span class="logo-bracket">[</span>ZV<span class="logo-accent">SEC</span><span class="logo-bracket">]</span></span>
+                <p>Sovereign-grade AI threat intelligence for modern critical infrastructure.</p>
+                <div class="footer-status">
+                    <span class="status-dot active"></span>
+                    <span class="mono">All systems operational</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4 class="mono">PLATFORM</h4>
+                    <ul>
+                        <li><a href="#">Capabilities</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="mono">COMPANY</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Security Blog</a></li>
+                        <li><a href="#">Threat Reports</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="mono">COMPLIANCE</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">SOC 2 Type II</a></li>
+                        <li><a href="#">GDPR / CCPA</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="mono">&copy; 2026 ZVsecurity Inc. All rights reserved.</p>
+            <p class="mono footer-credit">Designed by Arthur H. Loua &nbsp;|&nbsp; Web Designer + Security Developer</p>
+            <div class="footer-social">
+                <a href="#" aria-label="Twitter/X">X</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="GitHub">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
